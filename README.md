@@ -1,17 +1,40 @@
-# mi_primera_app
+# Cursos ADSO
 
-A new Flutter project.
+## Descripción
+Aplicación móvil desarrollada con Flutter y Dart para visualizar cursos del programa Análisis y Desarrollo de Software (ADSO).
 
-## Getting Started
+## Funcionalidades
+- Inicio de sesión.
+- Listado de cursos.
+- Visualización del detalle de cada curso.
+- Navegación entre pantallas.
+- Cierre de sesión.
 
-This project is a starting point for a Flutter application.
+## Tecnologías utilizadas
+- Flutter
+- Dart
+- Android Studio
+- Visual Studio Code
 
-A few resources to get you started if this is your first Flutter project:
+## Capturas de pantalla
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### 1. Inicio de sesión
+![Login](capturas/login.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 2. Lista de cursos
+![Cursos](capturas/cursos.png)
+
+### 3. Detalle del curso
+![Detalle](capturas/detalle.png)
+
+### 4. Configuración del entorno
+![Flutter Doctor](capturas/flutter-doctor.png)
+
+![Flutter Devices](capturas/flutter-devices.png)
+
+## Integrantes
+- Angely Valentina Urbano Chaves
+
+## Ejecución del proyecto
+flutter pub get
+flutter run
